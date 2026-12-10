@@ -2,7 +2,7 @@
 
 <h3>Fullstack developer .NET/Angular</h3>
 
-- 🔭 I’m currently learning about microservices and creating a new app [MemoryCardApp](https://github.com/bdaluz/MemoryCardFrontend)
+- 🌱 Learning and growing as a software developer at 42 São Paulo
 - ⚡ As a personal interest **I enjoy building self-hosted projects in my spare time, including media servers, Pi-hole, and game servers. Proxmox is extremely helpful for this.**
 
 <h3 align="left">Connect with me:</h3>
